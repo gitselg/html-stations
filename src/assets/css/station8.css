@@ -1,0 +1,33 @@
+header {
+    background: #ffffff;
+    height: 20px;
+}
+body {
+    background: #c4c4c4;
+}
+footer {
+    background-color: #ffffff;
+    height: 20px;
+}
+div[role = main] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    background: #ffffff;
+    padding: 1px;
+}
+.card__title {
+    color: #282828;
+    font-size: 14px;
+}
+.card__description {
+    color: #282828;
+    font-size: 12px;
+}
+.card__img-top {
+    width: 288px;
+    height: 182px;
+    margin-bottom: 1px;
+}
